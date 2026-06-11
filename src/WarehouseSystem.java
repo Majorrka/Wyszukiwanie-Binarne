@@ -80,7 +80,7 @@ public class WarehouseSystem {
         } else if (ceilingResult != -1) {
             System.out.println("Dokładne indeks: " + ceilingResult);
         } else {
-            System.out.println("-> Paczki brak, oraz nie ma w magazynie żadnego wyższego numeru.");
+            System.out.println("Paczki brak, oraz nie ma w magazynie żadnego wyższego numeru.");
         }
     }
 }
